@@ -32,7 +32,7 @@ def generate_script(req: KeywordRequest):
     
     try:
         genai.configure(api_key=current_key)
-        # 향후 모델을 gemini-2.5-pro 등으로 변경 가능
+        # 향후 모델을 gemini-3.8-flash 등으로 변경 가능
         model = genai.GenerativeModel('gemini-3.5-flash') 
         prompt = f"""
         당신은 유튜브 쇼츠, 인스타그램 릴스, 틱톡에서 조회수를 떡상시키는 전문 콘텐츠 기획자입니다.
